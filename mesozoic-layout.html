@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mesozoic Isle Layout Preview</title>
+    <style>
+      :root {
+        --base: #f4f1e8;
+        --surface: #fffdf7;
+        --primary: #31573a;
+        --secondary: #6b7f66;
+        --accent: #d88f2d;
+        --base-color: #2f352f;
+        --muted: #5f6e62;
+        --border: #d8d4c8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      .bg-base { background: var(--base); }
+      .bg-surface { background: var(--surface); }
+      .text-primary { color: var(--primary); }
+      .text-secondary { color: var(--secondary); }
+      .text-accent { color: var(--accent); }
+      .text-base-color { color: var(--base-color); }
+      .text-muted { color: var(--muted); }
+      .border-base { border-color: var(--border); }
+
+      .min-h-screen { min-height: 100vh; }
+      .max-w-7xl { max-width: 80rem; }
+      .mx-auto { margin-left: auto; margin-right: auto; }
+      .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+      .py-16 { padding-top: 4rem; padding-bottom: 4rem; }
+      .py-24 { padding-top: 6rem; padding-bottom: 6rem; }
+      .mt-4 { margin-top: 1rem; }
+      .mt-8 { margin-top: 2rem; }
+
+      .flex { display: flex; }
+      .items-center { align-items: center; }
+      .justify-between { justify-content: space-between; }
+      .justify-center { justify-content: center; }
+      .gap-4 { gap: 1rem; }
+      .gap-6 { gap: 1.5rem; }
+
+      .text-center { text-align: center; }
+      .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+      .text-base { font-size: 1rem; line-height: 1.6; }
+      .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+      .text-5xl { font-size: 3rem; line-height: 1.1; }
+      .font-semibold { font-weight: 600; }
+      .font-bold { font-weight: 700; }
+
+      .border-b {
+        border-bottom-width: 1px;
+        border-bottom-style: solid;
+      }
+
+      .btn-accent {
+        background: var(--accent);
+        color: #1d170d;
+        border: 1px solid transparent;
+        border-radius: 0.5rem;
+        padding: 0.7rem 1.15rem;
+        font-size: 0.95rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .btn-accent:hover {
+        filter: brightness(0.96);
+      }
+
+      .hero-card {
+        max-width: 44rem;
+        margin: 0 auto;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 0.75rem;
+        padding: 2rem;
+      }
+
+      .nav-link {
+        color: var(--base-color);
+        text-decoration: none;
+        font-size: 0.95rem;
+        font-weight: 500;
+      }
+
+      .footer-top {
+        border-top-width: 1px;
+        border-top-style: solid;
+      }
+    </style>
+  </head>
+  <body class="bg-base text-base-color">
+    <div class="bg-base min-h-screen">
+      <header class="bg-surface border-b border-base">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div class="text-xl font-bold text-primary">Mesozoic Isle</div>
+
+          <nav class="flex gap-6">
+            <a class="nav-link" href="#">Attractions</a>
+            <a class="nav-link" href="#">Activities</a>
+            <a class="nav-link" href="#">Accommodation</a>
+          </nav>
+
+          <button class="btn-accent">Book Now</button>
+        </div>
+      </header>
+
+      <section class="py-24">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+          <div class="hero-card">
+            <h1 class="text-5xl font-bold text-primary">Welcome to Mesozoic Isle</h1>
+            <p class="text-base text-muted mt-4">
+              Experience prehistoric adventures across a dinosaur-themed island with guided trails,
+              fossil quests, and unforgettable safari tours.
+            </p>
+            <div class="mt-8 flex justify-center">
+              <button class="btn-accent">Book Your Adventure</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="bg-surface footer-top border-base py-16">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="flex items-center justify-between">
+            <div>
+              <div class="text-xl font-semibold text-primary">Mesozoic Isle</div>
+              <p class="text-sm text-muted mt-4">Prehistoric journeys, modern comfort.</p>
+            </div>
+            <nav class="flex gap-4">
+              <a class="nav-link" href="#">About</a>
+              <a class="nav-link" href="#">Packages</a>
+              <a class="nav-link" href="#">Contact</a>
+            </nav>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
